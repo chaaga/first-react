@@ -1,9 +1,9 @@
-import React from react
+import React from "react"
 
 export default function Main() {
     const [meme, setMeme] = React.useState({
-        topText:"One does not simply"
-        bottomText:"Walk into Mordor"
+        topText:"One does not simply",
+        bottomText:"Walk into Mordor",
         imageUrl:"http://i.imgflip.com/1bij.jpg"
     })
     /**
